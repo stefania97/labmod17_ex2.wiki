@@ -1,6 +1,6 @@
 ### Modellazione delle gambe
 
-# Creo il box principale
+
 * creo un box 3x50x3
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.%20creo%20box.png)
 * seleziono gli edge perimetrali e clicco su **Connect** poi scelgo il distanziamento e la posizione corretti
@@ -19,11 +19,11 @@
 * torno su vertici e seleziono quelli centrali che compongono il cerchio e infine applico il modificatore **Spherify** in modo da ottenere un cerchio perfetto
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.6%20spherify.png)
 
-# Elimino la faccia superiore del box
+Elimino la faccia superiore del box
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.7%20selziono%20polygon%20top.png)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.8%20cancello%20polygon%20top.png)
 
-# Do spessore al tutto
+Do spessore al tutto
 * seleziono tutti gli edges presenti
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.9%20seleziono%20tutti%20gli%20edges.png)
 * con il comando **scala+shift** do un leggero spessore ai 4 lati
@@ -56,11 +56,10 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.10%20scalo%20l'estusione.png)
 
 
-
-### Copio la gamba così fatta (copy) 3 volte
+### Copio la gamba così fatta (copy) 3 volte (4totali)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.%20faccio%20le%20copie.png)
-* Due gambe sono così pronte
-## Per le altre due gambe devo ripetere il procedimento appena visto per creare l'incastro, una volta a destra e una a sinistra
+* due gambe sono così pronte
+* per le altre due gambe devo ripetere il procedimento appena visto per creare l'incastro, una volta a destra e una a sinistra
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.1%20aggiungo%20particolari%20copie.png)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.2%20altri%20particolari%20copie.png)
 
