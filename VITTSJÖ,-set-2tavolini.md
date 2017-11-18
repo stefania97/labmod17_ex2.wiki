@@ -58,8 +58,3 @@ Do spessore al tutto
 
 ### Copio la gamba così fatta (copy) 3 volte (4totali)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.%20faccio%20le%20copie.png)
-* due gambe sono così pronte
-* per le altre due gambe devo ripetere il procedimento appena visto per creare l'incastro, una volta a destra e una a sinistra
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.1%20aggiungo%20particolari%20copie.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.2%20altri%20particolari%20copie.png)
-
