@@ -1,5 +1,3 @@
-### Modellazione del set di tavolini VITTSJÖ
-
 ### Modellazione delle gambe
 
 # Creo il box principale
@@ -34,12 +32,35 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.11%20seleziono%20border%20e%20do%20spessore.png)
 
 
-# Creo il nesso che permette l'incastro
+# Creo il nesso che permette l'incastro con gli altri pezzi
 * seleziono nuovamente gli edges perimetrali e clicco su **Connect** posizionando i nuovi loop nel posto giusto
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.%20conncet.png)
+* creo una griglia come in figura attraverso ripetute operazioni di **Connect**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.1%20connect%20multipli.png)
+* seleziono polygon e cancello le facce della striscia in mezzo come in figura
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.2%20cancello%20polygon.png)
+* estrudo gli edges con il comando **muovi+shift**come in figura
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.3%20estudo%20edges.png)
+* creo un foro con il metodo utilizzato prima
+* seleziono gli edges estrusi e con il comando **scala+shift** creo un leggero spessore
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.4%20seleziono%20edges%20e%20scalo%20(dare%20spessore).png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.5%20effettospessore.png)
+* allineo i vertici inferiori modificando le coordinate dei singoli vertici. Poi do spessore al bordo con il comando **muovi+shift**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.6%20allineo%20vertici.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.7%20do%20spessore%20al%20bordo.png)
+* prima di procedere applico **Reset Xform**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.8%20reset%20x%20form.png)
+* seleziono i polygon come in figura e li estrudo con **Extrude** (pannello di destra)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.9%20seleziono%20polygon%20ed%20estudo.png)
+* infine scalo leggermente verso l'interno
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.10%20scalo%20l'estusione.png)
 
 
 
-
-
+### Copio la gamba così fatta (copy) 3 volte
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.%20faccio%20le%20copie.png)
+* Due gambe sono così pronte
+## Per le altre due gambe devo ripetere il procedimento appena visto per creare l'incastro, una volta a destra e una a sinistra
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.1%20aggiungo%20particolari%20copie.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.2%20altri%20particolari%20copie.png)
 
