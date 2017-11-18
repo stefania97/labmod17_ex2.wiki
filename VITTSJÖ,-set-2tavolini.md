@@ -56,5 +56,5 @@ Do spessore al tutto
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.10%20scalo%20l'estusione.png)
 
 
-### Copio la gamba così fatta (copy) 3 volte (4totali)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.%20faccio%20le%20copie.png)
+### Copio la gamba così fatta (copy) 
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.%20faccio%20la%20copia.png)
