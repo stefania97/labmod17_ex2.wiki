@@ -63,7 +63,7 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.2%20elimino%20polygon.png)
 * applico il comando **Bridge** per creare una gamba di collegamento tra le due
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.4%20risultato%20bridge.png)
-* andando su polygon seleziono una delle due gambe e ne faccio una copia (copy) posizionandola a 50 unità di distanza 
+* andando su polygon seleziono una delle due gambe e ne faccio una copia con **muovi+shift** (clone to element)posizionandola a 50 unità di distanza 
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.5%20copio%20polygon.png)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.6%20risultato%20copio%20polygon.png)
 * nella nuova copia elimino il nesso che non serve cancellando i polygon che lo compongono e sfrutto la griglia per poter creare la gamba di collegamento con le altre due (che quindi avrà già il giusto spessore)
