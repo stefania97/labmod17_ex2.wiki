@@ -88,4 +88,9 @@
 * seleziono i polygon centrali e li cancello
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.1%20seleziono%20polygon.png)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.2%20elimino%20polygon.png)
+* creo una copia (clone to element) del nesso d'incastro e lo posiziono al centro di uno dei quattro quadrati agli angoli, poi ripeto l'operazione per gli altri angoli
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.3%20clono%20incastro.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.4%20clonati%204%20incastri.png)
+* applico **Attach** tra i nessi e il box di base
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.5%20attach.png)
 
