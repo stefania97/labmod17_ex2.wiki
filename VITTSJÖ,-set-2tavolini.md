@@ -5,7 +5,7 @@
 * seleziono gli edge perimetrali e clicco su **Connect** poi scelgo il distanziamento e la posizione corretti
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.1%20connect.png)
 
-# Per creare il foro nella parte superiore, scelgo un modo alternativo alle operazioni booleane:
+# *Per creare il foro nella parte superiore, scelgo un modo alternativo alle operazioni booleane:
 * clicco su polygon e seleziono la faccia che ho appena creato 
 * nel pannello di destra clicco su **Tassellate** (pannello di destra) in modo da dividere la faccia in 4 quadranti
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.2%20tassellate.png)
@@ -53,7 +53,26 @@
 * infine scalo leggermente verso l'interno
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.10%20scalo%20l'estusione.png)
 
-
-* creo una copia della gamba così fatta (copy) 
+# Creo e assemblo la struttura portante
+* creo una copia della gamba così fatta (copy) e la posiziono a 50 unità di distanza (l'ingombro complessivo del tavolo è 50x50x50)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.%20faccio%20la%20copia.png)
-
+* le seleziono entrambe e clicco su **Attach** (pannello di destra)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.1%20attach.png)
+* in entrambe le copie elimino il quadratino laterale (polygon) adiacente al nesso già precedentemente creato e seleziono tutto il bordo 
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.2%20elimino%20polygon.png)
+* applico il comando **Bridge** per creare una gamba di collegamento tra le due
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.3%20bridge%20edges.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.4%20risultato%20bridge.png)
+* andando su polygon seleziono una delle due gambe e ne faccio una copia (copy) posizionandola a 50 unità di distanza 
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.5%20copio%20polygon.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.6%20risultato%20copio%20polygon.png)
+* nella nuova copia elimino il nesso che non serve cancellando i polygon che lo compongono e sfrutto la griglia per poter creare la gamba di collegamento con le altre due (che quindi avrà già il giusto spessore)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.7%20elimino%20estrusione%20e%20seleziono%20polygon.png)
+* estrudo le facce (polygon) evidenziate in figura di 50 unità
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.8%20estrudo%20poygon%2050.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.9%20risultato%20estrusione.png)
+* creo il foro che permette l'avvitamento con l'altra gamba. Per farlo utilizzo il metodo visto prima*
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.10%20inizio%20a%20creare%20il%20buco.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.11%20creato%20il%20buco.png)
+* creo una copia con **muovi+shift** (clone to element) dell'elemento e lo posiziono a 50 unità
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.12%20copy%20element.png)
