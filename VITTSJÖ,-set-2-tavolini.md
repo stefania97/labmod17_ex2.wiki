@@ -1,4 +1,4 @@
-### Modellazione delle gambe
+### Modellazione delle gambe d'appoggio
 
 * creo un box 3x50x3
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.%20creo%20box.png)
@@ -76,3 +76,14 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.11%20creato%20il%20buco.png)
 * creo una copia con **muovi+shift** (clone to element) dell'elemento e lo posiziono a 50 unità
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.12%20copy%20element.png)
+
+### Modellazione della base d'appoggio del vetro
+
+* creo un box 50*50*3 con 17 segmenti (50/3) 
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4%20creo%20un%20piano%2017x17.png)
+* seleziono i polygon centrali e li cancello
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.1%20seleziono%20i%20polygon.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.2%20cancello%20i%20polygon.png)
+
+
+
