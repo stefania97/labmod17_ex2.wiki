@@ -62,7 +62,6 @@
 * in entrambe le copie elimino il quadratino laterale (polygon) adiacente al nesso già precedentemente creato e seleziono tutto il bordo 
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.2%20elimino%20polygon.png)
 * applico il comando **Bridge** per creare una gamba di collegamento tra le due
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.3%20bridge%20edges.png)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.4%20risultato%20bridge.png)
 * andando su polygon seleziono una delle due gambe e ne faccio una copia (copy) posizionandola a 50 unità di distanza 
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.5%20copio%20polygon.png)
