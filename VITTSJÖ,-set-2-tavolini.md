@@ -37,9 +37,10 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.1%20connect%20multipli.png)
 * seleziono polygon e cancello le facce della striscia in mezzo come in figura
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.2%20cancello%20polygon.png)
-* estrudo gli edges con il comando **muovi+shift**come in figura
+* estrudo gli edges con il comando **muovi+shift** come in figura
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.3%20estudo%20edges.png)
-* creo un foro con il metodo utilizzato prima
+* creo un foro con il metodo utilizzato prima*
+
 * seleziono gli edges estrusi e con il comando **scala+shift** creo un leggero spessore
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.4%20seleziono%20edges%20e%20scalo%20(dare%20spessore).png)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.5%20effettospessore.png)
