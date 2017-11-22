@@ -123,5 +123,6 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/5.3.2%20foro%20finito.png)
 (dal momento che le gambe sono due copie e due instance devo ripetere questi procedimenti due volte)
 
-MODELLO FINITO
+STATO DEL MODELLO:
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/6%20tavolo%20finito.png)
+(mancano ancora da modellare le viti)
