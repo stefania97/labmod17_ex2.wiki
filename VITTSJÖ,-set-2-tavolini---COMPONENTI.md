@@ -52,3 +52,14 @@
 
 COMPONENTE FINITO
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/122158/22%20fine.png)
+
+
+## Componente 107616
+* apro il file precedente (merge file) e applico **Detach** tra i due elementi in modo da poter eliminare la testa della vite. Allungo la base scalandola in direzione z
+* 
+
+
+
+
+
+
