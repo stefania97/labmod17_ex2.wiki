@@ -55,10 +55,26 @@ COMPONENTE FINITO
 
 
 ## Componente 107616
-* apro il file precedente (merge file) e applico **Detach** tra i due elementi in modo da poter eliminare la testa della vite. Allungo la base scalandola in direzione z
-* 
+* apro il file precedente (**merge file**) e applico **Detach** tra i due elementi in modo da poter eliminare la testa della vite. Allungo la base scalandola in direzione z
+* creo un cilindro
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/1.%20creo%20cilindro.png)
+* seleziono gli edge superiori e applico **Chamfer**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/2.%20seleziono%20edge%20sopra.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/3.%20chamfer.png)
+* seleziono i due edge evidenziati in figura e quelli adiacenti e applico **Connect** in modo da creare un rettangolo
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/4.1%20conncect.png)
+* seleziono ora gli edge perpendicolari al rettangolo formatosi e clicco **Connect**. Dopo andando su vertex sistemo la posizione dei vertici modificando le coordinate delle y
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/4.2%20conncect.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/4.4%20sposto%20vertici%20completo.png)
+* seleziono gli edge superiori della croce e applico ancora **Connect** e faccio lo stesso con gli altri lati della croce
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/5%20connect%20interno.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/5.1%20connect%20interno.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/5.2%20connect%20interno%20fine.png)
+* seleziono i polygon della croce più interna e li estrudo con valore negativo
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/6.1%20estrudo%20polygon.png)
 
-
+COMPONENTE FINITO
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/fine.png)
 
 
 
