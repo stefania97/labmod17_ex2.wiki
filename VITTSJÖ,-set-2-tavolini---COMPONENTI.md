@@ -1,5 +1,7 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/componenti.png)
 
+tutti i componenti sono realizzati nelle dimensioni reali approssimate 
+
 ## Componente 122158
 * creo una una spirale (Helix) dal menu Object Type -> Splines (l'elica deve avere lo stesso parametro in Radius 1 e Radius 2) 
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/122158/1%20creo%20una%20spirale.png)
@@ -110,3 +112,11 @@ COMPONENTE FINITO
 COMPONENTE FINITO
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/10%20attcah%20e%20smoothing%20group.png)
 
+
+## Componente 123741
+* creo un piano con spessore minimo
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123741/1%20creo%20un%20piano.png)
+* creo un cilindro
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123741/2%20creo%20un%20cilindro.png)
+* clono il cilindro (instance) e li posiziono alla giusta distanza
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123741/3%20clono%20il%20cilindro.png)
