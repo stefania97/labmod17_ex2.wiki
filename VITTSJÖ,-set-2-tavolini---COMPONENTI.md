@@ -77,5 +77,36 @@ COMPONENTE FINITO
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/107616/fine.png)
 
 
+## Componente 123723
+* creo un'elica e ripeto i passaggi di prima per creare la filettatura
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/1.%20creo%20un'elica.png)
+* seleziono il bordo inferiore e lo prolungo leggermente con **muovi+shift**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/2%20prolungo%20inferiore.png)
+* seleziono i vertici inferiori e li allineo sia all'asse x che y (pannello di destra) in modo da fare la punta. Poi clicco su **Collapse** per unificarli in un unico vertice
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/3%20seleziono%20vertici%20inferiori.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/3.1%20faccio%20convertere%20in%20vertici.png)
+* scalo il in direzione y
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/4%20scalo.png)
+* creo un cilindro con 24 lati (sides)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/5%20creo%20cilindro%2024%20sides.png)
+* seleziono gli edges superiori e applico **Chamfer**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/5.1%20selziono%20edges%20sopra.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/5.2%20chamfer.png)
+* elimino le facce (polygons) inferiori evidenziate in figura
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/5.1%20selziono%20edges%20sopra.png)
+* applico **Shell** per dare spessore
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/6%20shell.png)
+* creo una croce nella parte superiore selezionando i vertici e cliccando **Connect**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/7%20creo%20croce.png)
+* seleziono i polygons che compongono la croce e creo un **Inset**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/7.2%20inset%20croce.png)
+* seleziono tutti i polyogn ad eccezione di quelli che compongono la croce e quelli subito vicini e applico **MSmooth**
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/8%20msmooth%20prima.png)
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/8.1%20risultsto%20msmooth.png)
+* adesso seleziono l'inset della croce e lo estrudo con valore negativo
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/9%20estrudo%20croce.png)
+* posiziono la testa sopra alla base e clicco su **Attach** per unire i due elementi. Poi seleziono tutti i polygons e applico smoothing groups a 1.
 
+COMPONENTE FINITO
+![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/componenti/123723/10%20attcah%20e%20smoothing%20group.png)
 
