@@ -14,10 +14,6 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.2%20incrocio%20vertici.png)
 * seleziono il vetrice centrale e clicco su **Chamfer** (pannello di destra) creando una sorta di cerchio
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.3%20chamfer.png)
-* clicco su edges e seleziono a due a due gli edge appena creati (vedi figura) e poi clicco su **Conncet** impostando a 4 il numero di segmenti
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.4%20conncect.png)
-* torno su vertici e seleziono quelli centrali che compongono il cerchio e applico il modificatore **Spherify** in modo da ottenere un cerchio perfetto
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.5%20spherify.png)
 
 
 * elimino la faccia (polygon) superiore del box
