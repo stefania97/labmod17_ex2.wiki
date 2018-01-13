@@ -16,60 +16,9 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.3%20chamfer.png)
 
 
-* elimino la faccia (polygon) superiore del box
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.6%20elimino%20polygon%20top.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.7%20risultato%20eliminaizone.png)
-* con il comando **Shell** do un leggero spessore ai lati e al foro
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.8%20shell.png)
-
 ### Creo il nesso che permette l'incastro con gli altri pezzi
-* seleziono gli edges della quartultima faccia a partire dal basso e clicco su **Connect** diverse volte fino a creare una griglia come in foto
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.%20connect.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.1%20connect2.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.3%20connect3.png)
-* seleziono gli edge in mezzo come in figura e li estrudo
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.4%20seleziono%20edges%20da%20estrudere.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.5%20estrudo.png)
-* inserisco un loop e creo un foro con il metodo utilizzato prima*
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.6%20inserisco%20loop.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.8%20risultato%20foro.png)
-* seleziono gli edges estrusi ad eccezione di quelli che compongono il cerchio del foro e con il comando **scala+shift** creo un leggero spessore
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.9%20seleziono%20edges%20per%20spessore.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.10%20risultato%20spessore.png)
-* allineo i vertici inferiori modificando le coordinate dei singoli vertici
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.11%20aggiusto%20vertici.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.12%20risultato%20vertici.png)
-* prima di procedere applico **Reset Xform**
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.13%20resetxform.png)
-* seleziono i polygon come in figura e li estrudo con **Extrude** (pannello di destra)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.14%20seleziono%20polygon.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.15%20estrudo%20polygon.png)
-* infine scalo leggermente verso l'interno
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.16%20scalo%20polygon.png)
-* per ultimo do spessore al bordo con il comando **muovi+shift**
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/2.17%20spessore%20al%20foro.png)
 
 ###  Assemblo la struttura delle gambe
-* creo due copie della gamba (clone to element) con **muovi+shift** e le posiziono a 50 unità di distanza (l'ingombro complessivo del tavolo è 50x50x50)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3%20creo%20due%20copie.png)
-* in entrambe elimino il quadrato laterale (polygon) adiacente al nesso e seleziono tutto il bordo 
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.2%20elimino%20polygon.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.3%20seleziono%20il%20bordo.png)
-* uso il comando **Bridge** per creare una gamba di collegamento tra le due. Agli edge di quest'ultima applico **Chamfer** per smussare gli spigoli vivi
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.4%20bridge.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.4.2%20chamfer%20al%20bridge.png)
-* nella terza copia elimino il nesso cancellando i polygon che lo compongono e la ruoto di 180°
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.5%20elimino%20incastro.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.6%20ruoto.png)
-* anche in questo caso seleziono il bordo e lo estrudo di 50 unità
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.7%20seleziono%20bordo.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.8%20estrudo.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.9%20risultato%20estrusione.png)
-* creo il foro che permette l'avvitamento con l'altra parte di gamba. Per farlo utilizzo il metodo visto prima*
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.10%20creo%20foro.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.11%20posiziono%20in%20corrispondenza.png)
-* creo una copia con **muovi+shift** (clone to element) dell'elemento e lo posiziono a 50 unità di distanza
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/3.12%20quarta%20gamba.png)
 
 
 ### Modellazione della base d'appoggio del vetro
