@@ -34,15 +34,6 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.4%20clonati%204%20incastri.png)
 * seleziono il bordo dove è rimasto il vuoto e applico **Bridge** (pannello di destra)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.4.2.png)
-* creo un box piccolino a cui faccio assumere la conformazione dei sostegni del vetro. Per farlo utilizzo gli swift loop, gli smoothing groups (polygon) e **MSmooth** (mesh smooth) insieme alle classiche operazioni scala e muovi. Infine ne faccio cinque copie (instance) e le posiziono correttamente
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.5%20sostegni%20vetro%20foto.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.5.1%20box%20per%20sostegni.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.5.2%20risultato%20sostegni%20vetro.png)
-* creo un cilindro e lo posiziono sopra ai sostegni del vetro. Poi muovo i suoi edges e faccio in modo che aderisca alla forma del sostegno
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.6%20creo%20cilindro.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.7%20adatto%20cilindro.png)
-* con il comando **Attach** unisco i cilindri, i sostegni del vetro e la struttura di sostegno superiore. Poi ruoto il tutto di 180° e lo posiziono sopra la struttura delle gambe
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.7.2%20ribalto%20il%20tutto.png)
 
 
 ### Creazione del vetro superiore
