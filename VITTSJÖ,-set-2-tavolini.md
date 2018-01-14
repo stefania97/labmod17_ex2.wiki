@@ -36,28 +36,10 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.4.2.png)
 
 
-### Creazione del vetro superiore
-* creo un piano 50x50x3 che funge da vetro e lo posiziono correttamente
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.8%20creo%20un%20piano%2050x50.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.9%20posiziono%20il%20piano%20al%20posto%20giusto.png)
-* rendo questo piano trasparente ciccando su di esso con il tasto destro --> object properties --> flaggo la casella "see throuh" attivabile cliccando sul pulsante "By object" a fianco
+* rendo il piano del vetro trasparente ciccando su di esso con il tasto destro --> object properties --> flaggo la casella "see throuh" attivabile cliccando sul pulsante "By object" a fianco
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.9.2%20rendo%20il%20piano%20trasparente.png)
 
 
-### Modifiche ai piedi del tavolo 
-* seleziono gli edges della parta inferiore del piede (quella a contatto con il pavimento) e clicco su **Connect** fino ad ottenere una griglia come in foto
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/5%20seleziono%20edges.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/5.1%20connect.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/5.1.2%20connect2.png)
-* seleziono la faccia (polygon) più interna e applico **Extrude** con un valore negativo
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/5.2%20estrudi.png)
-* seleziono la faccia estrusa e creo un foro con il solito metodo già visto*
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/5.3%20seleziono%20polygon%20per%20foro.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/5.3.2%20foro%20finito.png)
-(dal momento che le gambe sono due copie e due instance devo ripetere questi procedimenti due volte)
-
-
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/6%20tavolo%20finito.png)
 
 # Modellazione del tavolo più grande (molti dei passaggi sono gli stessi già visti e quindi andrò più veloce)
 
