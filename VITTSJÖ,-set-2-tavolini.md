@@ -35,53 +35,6 @@
 
 # Modelli il tavolo più grande con gli stessi passaggi già visti 
 
-### Modellazione della struttura delle gambe
-* copio la struttura delle gambe (copy) ed elimino le due non unite tra loro
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7%20copio%20gambe.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7.1%20elimino%20due%20gambe.png)
-* andando su polygon elimino la barra di collegamento tra le due gambe rimanenti
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7.2%20elimino%20polygon%20di%20collegamento.png)
-* clicco su border e lo estrudo di 39 unità (l'ingombro complessivo è di 90x45,5x45) poi avvicino l'altra gamba
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7.3%20seleziono%20bordo.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7.4%20estrudo%20di%2039.png)
-* dal momento che il tavolo è più basso di 5 cm elimino due quadrati superiori (polygon)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7.5%20elimino%202%20quadrati%20polygon%20superiori.png)
-* creo 2 fori con il solito metodo nelle due facce superiori (4 fori in totale)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7.6%20seleziono%20polygon%20per%20foro.png)
-* copio le due gambe (instance) e le posiziono a 84 unità di distanza
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/7.7%20copio%20le%20due%20gambe.png) 
-
-* creo un box
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/8%20creo%20un%20box.png)
-* elimino la faccia (polygon) superiore e inferiore
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/8.1%20elimino%20polygon%20temrinali.png)
-* seleziono gli edges perimetrali e applico **Chamfer** 
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/8.2%20chamfer.png)
-* creo due fori in corrispondenza dei nessi di incastro
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/8.3%20connect%20per%20buco.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/8.3%20risultato%20buco.png)
-
-* creo un cilindro con 20 sides
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9%20creo%20cilindro.png)
-* seleziono i polygons indicati in figura e li elimino
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.1%20seleziono%20polygons.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.1%20risultato%20eliminazione.png)
-* allineo i vertici selezionati all'asse x
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.2%20allineo%20i%20vertici.png)
-* per assottigliare un po' il cilindro sposto leggermente i vertici inferiori verso l'alto
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.3%20sposto%20i%20vertici%20per%20assottigliare.png)
-* faccio un foro nel centro
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.4%20faccio%20foro.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.5%20risultato%20foro.png)
-* seleziono tutti i polygon e applico smoothing group al massimo (32)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.6%20seleziono%20polygons%20e%20smoothing%20groups.png)
-* andando su border seleziono il foro e gli do spessore con **muovi+shift**
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.7%20do%20spessore%20al%20buco.png)
-* ne faccio 5 copie (instance) e le posiziono correttamente
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.8%20lo%20posiziono%20e%20lo%20copio%205%20volte.png)
-* applico **Attach** al box e ai cilindri creati, poi faccio una copia (instance), la ruoto e la colloco al suo posto
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/9.9%20faccio%20una%20copia%20del%20box%20e%20la%20ruoto.png)
-
 ### Modellazione della base d'appoggio del vetro
 * creo un box 90x45 con 30 segmenti da un verso e 15 dall'altro
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/10%20creo%20un%20piano%2090x45.png)
