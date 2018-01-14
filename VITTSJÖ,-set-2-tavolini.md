@@ -3,8 +3,6 @@
 ### Modellazione delle gambe 
 * creo un box 3x50x3 diviso in 17 segmenti (50/3)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.%20creo%20box%2017.png)
-* seleziono gli edges perimetrali e applico il comando **Chamfer** per smussare leggermente gli spigoli
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.0%20chamfer%20angoli.png)
 
 ###  *Per creare il foro nella parte superiore, scelgo un modo alternativo alle operazioni booleane:
 * clicco su polygon e seleziono la seconda faccia partendo dall'alto
@@ -12,14 +10,14 @@
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.1%20tassellate.png)
 * seleziono i vertici di una delle due diagonali e clicco su **Connect** (pannello di destra) poi ripeto il procedimento con i vertici dell'altra diagonale
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.2%20incrocio%20vertici.png)
-* seleziono il vetrice centrale e clicco su **Chamfer** (pannello di destra) creando una sorta di cerchio
+* seleziono il vetrice centrale e clicco su **Chamfer** (pannello di destra) creando una sorta di cerchio che alla fine andò ad arrotondare con il turbosmooth
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/1.3%20chamfer.png)
 
-
 ### Creo il nesso che permette l'incastro con gli altri pezzi
-
-###  Assemblo la struttura delle gambe
-
+*seleziono il polygon in questione e lo estrudo prima di 0.2 e poi di 0.1
+*elimino la faccia in evidenza e anche quelle inferiori
+*seleziono gli edges e li scalo nelle tre direzioni in modo da rastremare l'incastro
+*creo un foro con il metodo usato prima
 
 ### Modellazione della base d'appoggio del vetro
 * creo un box 50x50x3 con 17 segmenti per lato
@@ -27,21 +25,15 @@
 * seleziono i polygon centrali e li cancello
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.1%20seleziono%20polygon.png)
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.2%20elimino%20polygon.png)
-* anche in questo caso seleziono gli edges perimetrali e smusso gli spigoli vivi con il comando **Chamfer**
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.2.2%20arrotondo%20spigoli.png)
-* creo una copia (clone to element) del nesso d'incastro e lo posiziono al centro di uno dei quattro quadrati agli angoli, poi ripeto l'operazione copiandolo in corrispondenza degli altri angoli
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.3%20clono%20incastro.png)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.4%20clonati%204%20incastri.png)
-* seleziono il bordo dove è rimasto il vuoto e applico **Bridge** (pannello di destra)
-![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.4.2.png)
+* creo i nessi per l'incastro con il metodo usato prima
 
 
-* rendo il piano del vetro trasparente ciccando su di esso con il tasto destro --> object properties --> flaggo la casella "see throuh" attivabile cliccando sul pulsante "By object" a fianco
+* rendo il vetro trasparente ciccando su di esso con il tasto destro --> object properties --> flaggo la casella "see throuh" attivabile cliccando sul pulsante "By object" a fianco
 ![](https://github.com/stefania97/labmod17_ex2/blob/master/img/tutorial/4.9.2%20rendo%20il%20piano%20trasparente.png)
 
 
 
-# Modellazione del tavolo più grande (molti dei passaggi sono gli stessi già visti e quindi andrò più veloce)
+# Modelli il tavolo più grande con gli stessi passaggi già visti 
 
 ### Modellazione della struttura delle gambe
 * copio la struttura delle gambe (copy) ed elimino le due non unite tra loro
